@@ -6,8 +6,7 @@
 </h1>
 
 <p align="center">
-  A lightweight BSPWM desktop for Debian 13 (trixie) with five themes, six Polybar layouts,
-  live 3px ordered-Bayer GLSL wallpapers, and a matching Qt 6 SDDM theme.
+  A lightweight BSPWM desktop for Debian 13.
 </p>
 
 Mira is a set of dotfiles and native tools for a BSPWM session on X11. Its modular session layout
